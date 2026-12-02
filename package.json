@@ -1,0 +1,16 @@
+{
+  "name": "seo-crm",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local-first SEO workbench built around a site migration engine: crawl comparison and redirect-graph analysis for millions of URLs, offline.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "test": "node --test \"tests/*.test.js\"",
+    "check": "node scripts/check.mjs && node --test \"tests/*.test.js\""
+  }
+}

@@ -1,0 +1,10 @@
+node_modules/
+.DS_Store
+Thumbs.db
+*.log
+.env
+.env.*
+# Real exports and backups must never be committed. Put test files in samples/ with made-up data.
+*.xlsx
+seo-crm-backup-*.json
+private/
